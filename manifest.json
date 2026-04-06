@@ -1,0 +1,40 @@
+// {
+//   "manifest_version": 3,
+//   "name": "Dev's Script",
+//   "version": "1.1.1",
+//   "description": "'Read README before using'. Run script on single click. This extension is still under maintenance.",
+//   "permissions": ["scripting", "activeTab"],
+//   "icons": {
+//     "16": "icon16.png",
+//     "48": "icon48.png",
+//     "128": "icon128.png"
+//   },
+//   "action": {
+//     "default_title": "Run Script",
+//     "default_icon": {
+//       "16": "icon16.png",
+//       "48": "icon48.png"
+//     }
+//   },
+//   "background": {
+//     "service_worker": "background.js"
+//   }
+  
+// }
+
+{
+  "manifest_version": 3,
+  "name": "Video Helper",
+  "version": "1.0",
+  "description": "Run script on click",
+
+  "permissions": ["scripting", "activeTab"],
+
+  "action": {
+    "default_title": "Run Script"
+  },
+
+  "background": {
+    "service_worker": "background.js"
+  }
+}
